@@ -299,6 +299,6 @@ and results together in each experiment's notes.
 | Shashank Gadipally · `gadipallyshashank` | Windows 11 setup and reproduction, evaluation manifest | [PR #1](https://github.com/akshith-22/multimodal-gui-memory/pull/1) |
 | Sai Sri Laxmi Ryakam · `SaiSriLaxmiR` | Perturbation configuration and verification, progress-invalidation decision table | [Decision-table commit](https://github.com/akshith-22/multimodal-gui-memory/commit/33b0211c438fbdba9ee1b1edf6f3cfce6f145c87) and configuration evidence |
 | Mukund Giridhar · `MukundG07` | Matched trial execution and failure-trace analysis | Trial logs and a linked failure-analysis example |
-| Skandarsini Ramagiri Ramesh · `SKANDARSINI` | Mobile-Agent-v3 integration, debugging, architecture and walkthrough materials | Relevant shared code, workflow diagram, or annotated trace |
+| Skandarsini Ramagiri Ramesh · `SKANDARSINI` | Mobile-Agent-v3 integration, debugging, architecture, walkthrough materials, and memory integration regression tests | [Memory integration tests](MobileAgent/Mobile-Agent-v3/android_world_v3/android_world/agents/memory_integration_test.py) and [GUIOwl environment action routing](MobileAgent/Mobile-Agent-v3/android_world_v3/android_world/agents/gui_owl.py) |
 
 See UPSTREAM.md and retained upstream license files for attribution.
