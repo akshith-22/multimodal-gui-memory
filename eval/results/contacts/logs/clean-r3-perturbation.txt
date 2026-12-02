@@ -1,0 +1,235 @@
+C:\Users\mukun\Downloads\mobile\.venv\Lib\site-packages\pydub\utils.py:170: RuntimeWarning: Couldn't find ffmpeg or avconv - defaulting to ffmpeg, but may not work
+  warn("Couldn't find ffmpeg or avconv - defaulting to ffmpeg, but may not work", RuntimeWarning)
+C:\Users\mukun\Downloads\mobile\.venv\Lib\site-packages\google\api_core\_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.8) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.api_core past that date.
+  warnings.warn(message, FutureWarning)
+C:\Users\mukun\Downloads\mobile\multimodal-gui-memory-m2\MobileAgent\Mobile-Agent-v3\android_world_v3\android_world\agents\infer.py:23: FutureWarning: 
+
+All support for the `google.generativeai` package has ended. It will no longer be receiving 
+updates or bug fixes. Please switch to the `google.genai` package as soon as possible.
+See README for more details:
+
+https://github.com/google-gemini/deprecated-generative-ai-python/blob/main/README.md
+
+  import google.generativeai as genai
+2026-12-02 10:46:44,063 - base.py - 49 - WARNING - Tool `mobile_use` already exists! Overwriting with class <class 'android_world.agents.function_call_mobile_answer.AndroidWorldMobileUseV2'>.
+------function_call_mobile_with_answer-------
+E1202 17:46:44.326223    9092 trace.cc:86] Unknown tracer: none
+n_task_combinations:  1
+Initializing agent...
+Agent: <android_world.agents.gui_owl.GUIOwl object at 0x0000025CBC9B2B90>
+Starting eval with agent gui_owl and writing to C:\Users\mukun\Downloads\mobile\multimodal-gui-memory-m2\runs\windows-ContactsAddContact-clean-perturbation-20261202_104636\results\run_20261202T104645599929
+Running task: ContactsAddContact
+================================
+W1202 10:46:46.013910  9092 task_eval.py:125] Skipping app snapshot loading : Snapshot not found in /data/data/android_world/snapshots/com.google.android.contacts.
+Running task ContactsAddContact with goal "Create a new contact for Hugo Pereira. Their number is +13920741751."
+Diagnostic step budget override: 12
+========== action_response ==========
+('<thinking>\n'
+ 'To create a new contact for Hugo Pereira, I need to open the Contacts app or '
+ 'the Phone app, as these typically allow contact creation. The Phone app icon '
+ 'is visible on the home screen, which is a common entry point for managing '
+ 'contacts.\n'
+ 'Action: Tap on the Phone app icon to open it.\n'
+ '</thinking>\n'
+ '<tool_call>\n'
+ '{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [149, '
+ '819]}}\n'
+ '</tool_call>\n'
+ '<conclusion>\n'
+ '"I opened the Phone app to begin creating a new contact."\n'
+ '</conclusion>')
+Completed step 1.
+========== action_response ==========
+('<thinking>\n'
+ 'I intended to create a new contact for Hugo Pereira by first opening the '
+ 'Phone app. However, it seems that I accidentally pressed the home button '
+ 'instead of proceeding with the task. This brought me back to the home screen '
+ 'without making any progress toward adding the contact. I need to reopen the '
+ 'Phone app to continue with creating the contact.\n'
+ '</thinking>\n'
+ '<tool_call>\n'
+ '{"name": "mobile_use", "arguments": {"action": "system_button", "button": '
+ '"Home"}}\n'
+ '</tool_call>\n'
+ '<conclusion>\n'
+ 'I unintentionally returned to the home screen while trying to create a new '
+ 'contact.\n'
+ '</conclusion>')
+Completed step 2.
+========== action_response ==========
+('<thinking>\n'
+ 'I need to create a new contact for Hugo Pereira with the phone number '
+ '+13920741751. I previously opened the Phone app but accidentally returned to '
+ "the home screen. Now, I'm trying again by tapping on the Phone app icon to "
+ 'reopen it and proceed with creating the contact.\n'
+ '</thinking>\n'
+ '<tool_call>\n'
+ '{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [149, '
+ '819]}}\n'
+ '</tool_call>\n'
+ '<conclusion>\n'
+ 'I reopened the Phone app to continue creating a new contact for Hugo '
+ 'Pereira.\n'
+ '</conclusion>')
+Completed step 3.
+========== action_response ==========
+('<thinking>\n'
+ 'I have successfully reopened the Phone app and navigated to the Contacts '
+ 'section. Now, I see the option to "Create new contact," which is exactly '
+ "what I need to proceed with adding Hugo Pereira's information. By tapping "
+ 'this option, I will be able to enter his name and phone number.\n'
+ '</thinking>\n'
+ '<tool_call>\n'
+ '{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [505, '
+ '626]}}\n'
+ '</tool_call>\n'
+ '<conclusion>\n'
+ 'I tapped on "Create new contact" to begin adding Hugo Pereira\'s details.\n'
+ '</conclusion>')
+Completed step 4.
+========== action_response ==========
+('<thinking>\n'
+ 'I am in the process of creating a new contact for Hugo Pereira. I have '
+ 'already opened the Phone app and navigated to the "Create contact" screen. '
+ 'Now, I need to start entering his details. The first step is to input his '
+ 'first name, so I tapped on the "First name" field to begin typing "Hugo."\n'
+ '</thinking>\n'
+ '<tool_call>\n'
+ '{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [499, '
+ '388]}}\n'
+ '</tool_call>\n'
+ '<conclusion>\n'
+ 'I tapped on the "First name" field to start entering Hugo Pereira\'s first '
+ 'name.\n'
+ '</conclusion>')
+Completed step 5.
+========== action_response ==========
+('<thinking>\n'
+ 'I am in the process of creating a new contact for Hugo Pereira. I have '
+ 'already opened the Phone app and navigated to the "Create contact" screen. '
+ 'The first name field is currently active, and I need to enter "Hugo" as the '
+ 'first name. This is the next logical step in completing the contact creation '
+ 'process.\n'
+ '</thinking>\n'
+ '<tool_call>\n'
+ '{"name": "mobile_use", "arguments": {"action": "type", "text": "Hugo"}}\n'
+ '</tool_call>\n'
+ '<conclusion>\n'
+ 'I entered "Hugo" in the First name field for the new contact.\n'
+ '</conclusion>')
+Completed step 6.
+========== action_response ==========
+('<thinking>\n'
+ 'I have already entered "Hugo" in the First name field for the new contact. '
+ 'Now, I need to enter "Pereira" in the Last name field to continue creating '
+ 'the contact for Hugo Pereira. The Last name field is currently active, so I '
+ 'will type "Pereira" into it.\n'
+ '</thinking>\n'
+ '<tool_call>\n'
+ '{"name": "mobile_use", "arguments": {"action": "type", "text": "Pereira"}}\n'
+ '</tool_call>\n'
+ '<conclusion>\n'
+ 'I entered "Pereira" in the Last name field for the new contact.\n'
+ '</conclusion>')
+Completed step 7.
+========== action_response ==========
+('<thinking>\n'
+ "I have already entered Hugo Pereira's first and last names. Now, I need to "
+ 'add his phone number to complete the contact creation. The next logical step '
+ 'is to locate the phone number field, which may require scrolling down if '
+ "it's not visible on the current screen.\n"
+ '</thinking>\n'
+ '<tool_call>\n'
+ '{"name": "mobile_use", "arguments": {"action": "swipe", "coordinate": [499, '
+ '577], "coordinate2": [499, 289]}}\n'
+ '</tool_call>\n'
+ '<conclusion>\n'
+ 'I swiped up to scroll down the contact creation form to locate the phone '
+ 'number field.\n'
+ '</conclusion>')
+Completed step 8.
+========== action_response ==========
+('<thinking>\n'
+ 'I have successfully navigated to the Phone field in the contact creation '
+ "form. Now, I need to enter Hugo Pereira's phone number, +13920741751, into "
+ 'this field to complete the contact information.\n'
+ '</thinking>\n'
+ '<tool_call>\n'
+ '{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [322, '
+ '288]}}\n'
+ '</tool_call>\n'
+ '<conclusion>\n'
+ "I tapped on the Phone field to prepare for entering Hugo Pereira's phone "
+ 'number.\n'
+ '</conclusion>')
+Completed step 9.
+========== action_response ==========
+('<thinking>\n'
+ 'I have successfully navigated to the Phone field in the contact creation '
+ "form and am now ready to enter Hugo Pereira's phone number. The numeric "
+ 'keyboard is visible, indicating that I can type the number directly. My next '
+ 'step is to input the phone number +13920741751 into this field to complete '
+ 'the contact information.\n'
+ '</thinking>\n'
+ '<tool_call>\n'
+ '{"name": "mobile_use", "arguments": {"action": "type", "text": '
+ '"+13920741751"}}\n'
+ '</tool_call>\n'
+ '<conclusion>\n'
+ 'I entered the phone number +13920741751 into the Phone field for Hugo '
+ "Pereira's contact.\n"
+ '</conclusion>')
+Completed step 10.
+========== action_response ==========
+('<thinking>\n'
+ "I have successfully entered Hugo Pereira's phone number into the contact "
+ 'form. Now, I need to save this information to complete the creation of the '
+ 'new contact. The next logical step is to tap the "Save" button to store the '
+ "contact details in my phone's address book.\n"
+ '</thinking>\n'
+ '<tool_call>\n'
+ '{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [783, '
+ '86]}}\n'
+ '</tool_call>\n'
+ '<conclusion>\n'
+ 'I tapped the "Save" button to save Hugo Pereira\'s contact information.\n'
+ '</conclusion>')
+Completed step 11.
+========== action_response ==========
+('<thinking>\n'
+ 'The goal is to create a new contact for Hugo Pereira with the phone number '
+ '+13920741751. The current screen shows the contacts list, and Hugo Pereira '
+ 'is already listed. This suggests that the contact may have been created '
+ 'previously. To verify if the contact was created correctly, I should open '
+ 'the contact entry for Hugo Pereira and check if the phone number matches the '
+ 'required one.\n'
+ '\n'
+ 'Action: Click on the contact entry for Hugo Pereira to open and verify the '
+ 'details.\n'
+ '</thinking>\n'
+ '<tool_call>\n'
+ '{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [499, '
+ '224]}}\n'
+ '</tool_call>\n'
+ '<conclusion>\n'
+ 'Click on the contact entry for Hugo Pereira to open and verify the details.\n'
+ '</conclusion>')
+Completed step 12.
+Agent did not indicate task is done. Reached max number of steps.
+Task Failed ❌;  Create a new contact for Hugo Pereira. Their number is +13920741751.
+W1202 10:53:13.346745  9092 task_eval.py:125] Skipping app snapshot loading : Snapshot not found in /data/data/android_world/snapshots/com.google.android.contacts.
+
+
+                             task_num  num_complete_trials  mean_success_rate  mean_episode_length  total_runtime_s  num_fail_trials
+task                                                                                                                                
+ContactsAddContact                  0                  1.0                0.0                 12.0            387.0              0.0
+========= Average =========         0                  1.0                0.0                 12.0            387.0              0.0
+
+
+              mean_success_rate
+difficulty                 easy
+tags                           
+data_entry                  0.0
+parameterized               0.0
+
+Finished running agent gui_owl on android_world family. Wrote to C:\Users\mukun\Downloads\mobile\multimodal-gui-memory-m2\runs\windows-ContactsAddContact-clean-perturbation-20261202_104636\results\run_20261202T104645599929.
