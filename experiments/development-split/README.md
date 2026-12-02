@@ -64,6 +64,20 @@ revised state-aware implementation: it uses the current perturbation mode.
 
 ## What the runner records and checks
 
+To continue after Contacts has already completed, first resolve the app-setup
+error and then run only the remaining tasks in a new session:
+
+```bash
+python eval/run_development.py --execute --tasks ExpenseAddSingle MarkorCreateNote
+```
+
+This schedules 36 episodes. Retain the original session, including its failed
+initialization attempt. Combine the 18 completed Contacts results with these
+36 results only when model, agent/memory source, seeds, budgets, and task
+settings match; record the package-provisioning and tooling change separately.
+The new preflight checks required app packages before launching model requests.
+This is task-subset continuation, not automatic resumption or overwriting.
+
 - Writes a unique session under `runs/`, with the source commit, dirty-tree
   status, manifest snapshot/hash, expected goals, conditions, budgets, and
   trial order. It refuses to overwrite a nonempty session directory.

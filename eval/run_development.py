@@ -26,6 +26,11 @@ ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / 'eval/manifest.yaml'
 ANDROID_WORLD = ROOT / 'MobileAgent/Mobile-Agent-v3/android_world_v3'
 RUNNER = ROOT / 'AndroidReality/perturbation/run_ma3.py'
+TASK_PACKAGES = {
+    'ContactsAddContact': 'com.google.android.contacts',
+    'ExpenseAddSingle': 'com.arduia.expense',
+    'MarkorCreateNote': 'net.gsantner.markor',
+}
 # Keep the credential out of command-line arguments and saved plans. Inject it
 # only into the child interpreter's sys.argv immediately before runner startup.
 BOOTSTRAP = ('import os,runpy,sys; script=sys.argv[1]; '
@@ -113,7 +118,7 @@ def find_adb():
     return next((p for p in candidates if p and Path(p).is_file()), None)
 
 
-def preflight(manifest, adb, device, grpc_port):
+def preflight(manifest, adb, device, grpc_port, tasks=()):
     issues = []
     if not os.environ.get('ASU_API_KEY'):
         issues.append('ASU_API_KEY is not configured.')
@@ -136,6 +141,10 @@ def preflight(manifest, adb, device, grpc_port):
                 issues.append(f"Screen mismatch: {screen}; expected {wanted['screen']}.")
             if not densities or int(densities[-1]) != wanted['density']:
                 issues.append(f"Density mismatch: {density}; expected {wanted['density']}.")
+            for task in sorted(set(tasks)):
+                package = TASK_PACKAGES.get(task)
+                if package and not adb_command(adb, device, 'shell', 'pm', 'path', package).startswith('package:'):
+                    issues.append(f'Missing app for {task}: {package}. Install the benchmark APK before running.')
         except (subprocess.SubprocessError, OSError) as exc:
             issues.append(f'ADB check failed: {type(exc).__name__}.')
             abi, screen, density = None, None, None
@@ -159,6 +168,15 @@ def classify(log, returncode):
     if len(verdicts) != 1:
         return 'ambiguous_evaluator_results', None
     return 'completed', verdicts[0] == 'Successful'
+
+
+def select_tasks(plan, requested):
+    if not requested:
+        return plan
+    unknown = set(requested) - {c['task'] for c in plan}
+    if unknown:
+        raise ValueError(f'Unknown development tasks: {sorted(unknown)}')
+    return [cell for cell in plan if cell['task'] in requested]
 
 
 def run_trial(cell, args, manifest, env):
@@ -222,6 +240,7 @@ def main():
     parser.add_argument('--execute', action='store_true')
     parser.add_argument('--output', type=Path)
     parser.add_argument('--configurations', nargs='+', help='Optional subset of development configurations.')
+    parser.add_argument('--tasks', nargs='+', help='Optional subset of development tasks; use a new session to retain earlier results.')
     parser.add_argument('--adb-path', default=find_adb())
     parser.add_argument('--console-port', type=int, default=5554)
     parser.add_argument('--grpc-port', type=int, default=8554)
@@ -242,6 +261,10 @@ def main():
         if unknown:
             parser.error(f'Unknown development configurations: {sorted(unknown)}')
         plan = [c for c in plan if c['configuration'] in args.configurations]
+    try:
+        plan = select_tasks(plan, args.tasks)
+    except ValueError as exc:
+        parser.error(str(exc))
     commit = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=ROOT, text=True).strip()
     dirty = bool(subprocess.check_output(['git', 'status', '--porcelain', '--untracked-files=no'], cwd=ROOT, text=True))
     write_json(session / 'plan.json', {
@@ -254,7 +277,8 @@ def main():
     if not args.execute:
         print('Plan only: no model requests or Android tasks were executed.')
         return 0
-    checks = preflight(manifest, args.adb_path, args.device, args.grpc_port)
+    checks = preflight(manifest, args.adb_path, args.device, args.grpc_port,
+                       tasks=[cell['task'] for cell in plan])
     if dirty:
         checks['issues'].append('Tracked working tree is dirty; commit changes before matched runs.')
         checks['ready'] = False

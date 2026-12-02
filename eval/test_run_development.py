@@ -4,6 +4,7 @@ import copy
 import importlib.util
 from pathlib import Path
 import unittest
+from unittest import mock
 
 import yaml
 
@@ -81,6 +82,29 @@ class DevelopmentPlanTest(unittest.TestCase):
             copy.deepcopy(self.manifest['splits']['development']['instances'][0]))
         with self.assertRaises(ValueError):
             runner.make_plan(self.manifest, Path('/tmp/invalid'))
+
+    def test_continue_other_tasks_without_repeating_contacts(self):
+        remaining = runner.select_tasks(self.plan, ['ExpenseAddSingle', 'MarkorCreateNote'])
+        self.assertEqual(len(remaining), 36)
+        self.assertEqual({c['task'] for c in remaining}, {'ExpenseAddSingle', 'MarkorCreateNote'})
+        for task in ('ExpenseAddSingle', 'MarkorCreateNote'):
+            self.assertEqual(sum(c['task'] == task for c in remaining), 18)
+
+    def test_held_out_only_task_cannot_be_selected(self):
+        with self.assertRaises(ValueError):
+            runner.select_tasks(self.plan, ['SimpleCalendarAddOneEvent'])
+
+    def test_missing_expense_package_detected_before_model_calls(self):
+        replies = iter(['device', 'arm64-v8a', 'Physical size: 1080x2400',
+                        'Physical density: 420', ''])
+        with mock.patch.dict(runner.os.environ, {'ASU_API_KEY': 'synthetic-test-key'}), \
+             mock.patch.object(runner.importlib.util, 'find_spec', return_value=object()), \
+             mock.patch.object(runner, 'adb_command', side_effect=lambda *_: next(replies)), \
+             mock.patch.object(runner.socket, 'create_connection'):
+            report = runner.preflight(self.manifest, '/synthetic/adb', 'emulator-5554', 8554,
+                                      tasks=['ExpenseAddSingle'])
+        self.assertFalse(report['ready'])
+        self.assertTrue(any('com.arduia.expense' in issue for issue in report['issues']))
 
 
 class EvaluatorEvidenceTest(unittest.TestCase):
