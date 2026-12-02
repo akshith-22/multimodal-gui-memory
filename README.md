@@ -230,6 +230,19 @@ python eval/verify_manifest.py
 
 Run held-out instances only after the manifest's `frozen_commit` is set.
 
+The development-only runner plans or executes the three development tasks
+under clean/reset conditions for baseline, multimodal, and perturbation-aware
+memory (54 episodes). It does not launch held-out tasks:
+
+```bash
+python eval/run_development.py              # plan only
+python eval/run_development.py --execute    # requires provisioned emulator and ASU_API_KEY
+```
+
+See the [development experiment protocol](experiments/development-split/README.md)
+for budgets, evidence recording, and execution requirements. A generated plan
+does not establish that evaluation episodes have completed.
+
 ## Perturbation experiments
 
 Add flags to the Python command before its output redirection.

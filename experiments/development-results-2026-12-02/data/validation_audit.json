@@ -1,0 +1,34 @@
+{
+  "archive_sha256": "82a68c369e1343887bca4431fedd68b55ebe75873d24d98c72a788c1f3cefdd9",
+  "completed_trials": 54,
+  "excluded_attempts": [
+    {
+      "trial_id": "ExpenseAddSingle-clean-baseline-r1",
+      "status": "missing_evaluator_result",
+      "session": "runs/development-20261202T151402509153Z",
+      "returncode": 0,
+      "wall_time_s": 24.568
+    }
+  ],
+  "validated_cells": 18,
+  "all_evaluator_lines_match_metadata": true,
+  "all_action_counts_match_benchmark_summary": true,
+  "condition_counts": {
+    "clean": 27,
+    "state_reset": 27
+  },
+  "model_requests": [
+    "qwen3-vl-32b"
+  ],
+  "task_random_seeds": [
+    30
+  ],
+  "commits": [
+    "0f018b5cf1bf0aa347e2e0fb59a9f07cbfa8cda5",
+    "c9a2b04410114d39840ed7e929f9f650fb1fd474"
+  ],
+  "false_completions": 21,
+  "assessment_calls": 215,
+  "assessment_errors": 0,
+  "caution": "Three fixed development instances repeated three times per condition/configuration. No held-out generalization or verified recovery-rate claim."
+}

@@ -7,6 +7,7 @@ Run from the repository root with the virtual environment active:
 No emulator or API key is needed. Exits with status 1 if any goal differs.
 """
 
+import argparse
 import contextlib
 import io
 import os
@@ -19,19 +20,23 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'MobileAgent', 'Mobile-Agent-v3', 'android_world_v3'))
 warnings.filterwarnings('ignore')
 
-with contextlib.redirect_stdout(io.StringIO()):
-  from android_world import registry, suite_utils  # pylint: disable=g-import-not-at-top
-
-
 def main() -> int:
+  parser = argparse.ArgumentParser(description=__doc__)
+  parser.add_argument('--split', choices=('all', 'development', 'held_out'), default='all')
+  args = parser.parse_args()
   with open(os.path.join(ROOT, 'eval', 'manifest.yaml'), encoding='utf-8') as f:
     manifest = yaml.safe_load(f)
+
+  with contextlib.redirect_stdout(io.StringIO()):
+    from android_world import registry, suite_utils  # pylint: disable=g-import-not-at-top
 
   task_registry = registry.TaskRegistry().get_registry(
       registry.TaskRegistry.ANDROID_WORLD_FAMILY
   )
   failures = 0
   for split_name, split in manifest['splits'].items():
+    if args.split != 'all' and split_name != args.split:
+      continue
     tasks = sorted({inst['task'] for inst in split['instances']})
     with contextlib.redirect_stdout(io.StringIO()):
       suite = suite_utils.create_suite(
