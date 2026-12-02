@@ -1,0 +1,16 @@
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [144, 819]}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [506, 627]}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [499, 387]}}
+{"name": "mobile_use", "arguments": {"action": "type", "text": "Hugo"}}
+{"name": "mobile_use", "arguments": {"action": "type", "text": "Pereira"}}
+{"name": "mobile_use", "arguments": {"action": "swipe", "coordinate": [499, 742], "coordinate2": [499, 289]}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [396, 462]}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [861, 835]}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [422, 387]}}
+{"name": "mobile_use", "arguments": {"action": "type", "text": "Hugo"}}
+{"name": "mobile_use", "arguments": {"action": "type", "text": "Pereira"}}
+{"name": "mobile_use", "arguments": {"action": "swipe", "coordinate": [499, 565], "coordinate2": [499, 228]}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [499, 334]}}
+{"name": "mobile_use", "arguments": {"action": "type", "text": "+13920741751"}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [777, 84]}}
+{"name": "mobile_use", "arguments": {"action": "terminate", "status": "success"}}

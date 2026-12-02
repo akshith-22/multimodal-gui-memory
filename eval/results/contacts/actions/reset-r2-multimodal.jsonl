@@ -1,0 +1,24 @@
+{"name": "mobile_use", "arguments": {"action": "swipe", "coordinate": [517, 742], "coordinate2": [517, 287]}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [392, 464]}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [861, 837]}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [499, 388]}}
+{"name": "mobile_use", "arguments": {"action": "type", "text": "Hugo"}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [392, 464]}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [392, 464]}}
+{"name": "mobile_use", "arguments": {"action": "system_button", "button": "Home"}}
+{"name": "mobile_use", "arguments": {"action": "swipe", "coordinate": [499, 742], "coordinate2": [499, 287]}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [392, 464]}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [392, 464]}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [499, 464]}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [392, 464]}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [499, 464]}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [499, 464]}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [499, 464]}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [499, 464]}}
+{"name": "mobile_use", "arguments": {"action": "type", "text": "Pereira"}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [871, 839]}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [392, 464]}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [392, 464]}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [861, 837]}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [392, 464]}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [859, 836]}}

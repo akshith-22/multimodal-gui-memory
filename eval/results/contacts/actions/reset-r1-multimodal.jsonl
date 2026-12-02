@@ -1,0 +1,24 @@
+{"name": "mobile_use", "arguments": {"action": "swipe", "coordinate": [496, 742], "coordinate2": [496, 287]}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [395, 461]}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [865, 835]}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [499, 388]}}
+{"name": "mobile_use", "arguments": {"action": "type", "text": "Hugo"}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [395, 546]}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [395, 546]}}
+{"name": "mobile_use", "arguments": {"action": "system_button", "button": "Home"}}
+{"name": "mobile_use", "arguments": {"action": "system_button", "button": "Home"}}
+{"name": "mobile_use", "arguments": {"action": "swipe", "coordinate": [499, 739], "coordinate2": [499, 273]}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [393, 462]}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [865, 835]}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [499, 388]}}
+{"name": "mobile_use", "arguments": {"action": "type", "text": "Hugo"}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [393, 462]}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [499, 462]}}
+{"name": "mobile_use", "arguments": {"action": "type", "text": "Pereira"}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [499, 618]}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [393, 598]}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [499, 596]}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [393, 597]}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [393, 597]}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [393, 598]}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [393, 598]}}

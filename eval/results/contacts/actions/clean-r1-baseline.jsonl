@@ -1,0 +1,10 @@
+{"name": "mobile_use", "arguments": {"action": "swipe", "coordinate": [517, 742], "coordinate2": [517, 287]}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [392, 465]}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [861, 839]}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [499, 388]}}
+{"name": "mobile_use", "arguments": {"action": "type", "text": "Hugo"}}
+{"name": "mobile_use", "arguments": {"action": "type", "text": "Pereira"}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [322, 616]}}
+{"name": "mobile_use", "arguments": {"action": "type", "text": "+13920741751"}}
+{"name": "mobile_use", "arguments": {"action": "click", "coordinate": [777, 87]}}
+{"name": "mobile_use", "arguments": {"action": "terminate", "status": "success"}}
