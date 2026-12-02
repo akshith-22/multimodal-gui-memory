@@ -1,0 +1,2 @@
+trial_id,status,session,returncode,wall_time_s
+ExpenseAddSingle-clean-baseline-r1,missing_evaluator_result,runs/development-20261202T151402509153Z,0,24.568

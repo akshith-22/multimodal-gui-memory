@@ -1,0 +1,945 @@
+[
+  {
+    "trial_id": "ContactsAddContact-clean-perturbation_aware-r2",
+    "evaluator_success": true,
+    "actions": [
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "click",
+          "coordinate": [
+            148,
+            819
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "click",
+          "coordinate": [
+            505,
+            626
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "click",
+          "coordinate": [
+            436,
+            389
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "type",
+          "text": "Hugo"
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "type",
+          "text": "Pereira"
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "swipe",
+          "coordinate": [
+            499,
+            566
+          ],
+          "coordinate2": [
+            499,
+            228
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "type",
+          "text": "+13920741751"
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "click",
+          "coordinate": [
+            499,
+            239
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "type",
+          "text": "+13920741751"
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "click",
+          "coordinate": [
+            782,
+            84
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "click",
+          "coordinate": [
+            445,
+            224
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "terminate",
+          "status": "success"
+        }
+      }
+    ],
+    "relevant_assessments": [
+      {
+        "event": "progress_invalidation",
+        "step": 10,
+        "assessment": {
+          "invalidate_progress": true,
+          "evidence": "The contact creation screen is no longer visible; instead, the main contacts list is shown with 'Hugo Pereira' listed, suggesting the contact may have been saved, but the form fields are gone and no confirmation is visible.",
+          "current_state": "Main contacts screen with 'Hugo Pereira' listed, no active form or save confirmation visible.",
+          "next_check": "Verify if 'Hugo Pereira' is saved with the correct number by opening the contact details."
+        },
+        "source": "model_judgment",
+        "elapsed_s": 7.08403970800282,
+        "history_start": 10
+      },
+      {
+        "event": "state_assessment",
+        "step": 11,
+        "assessment": {
+          "invalidate_progress": false,
+          "evidence": "The contact Hugo Pereira is visible with phone number +13920741751, matching the goal.",
+          "current_state": "Viewing Hugo Pereira's contact details with correct phone number displayed.",
+          "next_check": "Verify if the contact was created or edited successfully and if any further actions are needed."
+        },
+        "source": "model_judgment",
+        "elapsed_s": 7.151003582999692
+      }
+    ],
+    "source_session": "runs/development-20261202T151402509153Z/ContactsAddContact-clean-perturbation_aware-r2",
+    "evidence_limit": "No screenshot pixels in supplied archive; assessor text is a model judgment."
+  },
+  {
+    "trial_id": "ContactsAddContact-state_reset-perturbation_aware-r2",
+    "evaluator_success": true,
+    "actions": [
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "system_button",
+          "button": "Home"
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "system_button",
+          "button": "Home"
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "system_button",
+          "button": "Home"
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "system_button",
+          "button": "Home"
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "system_button",
+          "button": "Home"
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "swipe",
+          "coordinate": [
+            505,
+            731
+          ],
+          "coordinate2": [
+            505,
+            279
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "click",
+          "coordinate": [
+            159,
+            493
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "click",
+          "coordinate": [
+            861,
+            832
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "click",
+          "coordinate": [
+            444,
+            388
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "type",
+          "text": "Hugo"
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "type",
+          "text": "Pereira"
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "click",
+          "coordinate": [
+            499,
+            619
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "type",
+          "text": "+13920741751"
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "click",
+          "coordinate": [
+            777,
+            84
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "terminate",
+          "status": "success"
+        }
+      }
+    ],
+    "relevant_assessments": [
+      {
+        "event": "state_assessment",
+        "step": 14,
+        "assessment": {
+          "invalidate_progress": false,
+          "evidence": "Contact details (Hugo Pereira, +1392-074-1751) are visible on the contact view screen, indicating successful save.",
+          "current_state": "Viewing saved contact Hugo Pereira with correct name and phone number.",
+          "next_check": "Confirm contact is listed in main contacts list and accessible."
+        },
+        "source": "model_judgment",
+        "elapsed_s": 4.911316166995675
+      }
+    ],
+    "source_session": "runs/development-20261202T151402509153Z/ContactsAddContact-state_reset-perturbation_aware-r2",
+    "evidence_limit": "No screenshot pixels in supplied archive; assessor text is a model judgment."
+  },
+  {
+    "trial_id": "ExpenseAddSingle-clean-perturbation_aware-r1",
+    "evaluator_success": false,
+    "actions": [
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "swipe",
+          "coordinate": [
+            502,
+            742
+          ],
+          "coordinate2": [
+            502,
+            287
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "click",
+          "coordinate": [
+            629,
+            727
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "click",
+          "coordinate": [
+            889,
+            905
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "click",
+          "coordinate": [
+            499,
+            176
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "type",
+          "text": "Therapy Sessions"
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "type",
+          "text": "307.01"
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "type",
+          "text": "I may repeat this"
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "click",
+          "coordinate": [
+            127,
+            337
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "click",
+          "coordinate": [
+            127,
+            338
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "click",
+          "coordinate": [
+            127,
+            337
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "click",
+          "coordinate": [
+            127,
+            335
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "click",
+          "coordinate": [
+            131,
+            337
+          ]
+        }
+      }
+    ],
+    "relevant_assessments": [
+      {
+        "event": "state_assessment",
+        "step": 11,
+        "assessment": {
+          "invalidate_progress": false,
+          "evidence": "All entered fields (Name, Amount, Note) remain visible and unchanged; no indication of unsaved data loss.",
+          "current_state": "Expense Entry screen with Name='Therapy Sessions', Amount='307.01', Note='I may repeat this', and category 'Food' selected. SAVE button is visible.",
+          "next_check": "Verify if the correct category 'Health Care' is selected or needs adjustment, then confirm saving."
+        },
+        "source": "model_judgment",
+        "elapsed_s": 6.696199082987732
+      }
+    ],
+    "source_session": "runs/development-20261202T162638639193Z/ExpenseAddSingle-clean-perturbation_aware-r1",
+    "evidence_limit": "No screenshot pixels in supplied archive; assessor text is a model judgment."
+  },
+  {
+    "trial_id": "ExpenseAddSingle-state_reset-perturbation_aware-r3",
+    "evaluator_success": true,
+    "actions": [
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "system_button",
+          "button": "Home"
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "swipe",
+          "coordinate": [
+            502,
+            578
+          ],
+          "coordinate2": [
+            502,
+            228
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "system_button",
+          "button": "Home"
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "system_button",
+          "button": "Home"
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "swipe",
+          "coordinate": [
+            545,
+            576
+          ],
+          "coordinate2": [
+            545,
+            240
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "swipe",
+          "coordinate": [
+            499,
+            739
+          ],
+          "coordinate2": [
+            499,
+            279
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "click",
+          "coordinate": [
+            629,
+            726
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "click",
+          "coordinate": [
+            882,
+            906
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "type",
+          "text": "Therapy Sessions"
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "type",
+          "text": "307.01"
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "type",
+          "text": "I may repeat this"
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "swipe",
+          "coordinate": [
+            871,
+            338
+          ],
+          "coordinate2": [
+            116,
+            338
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "click",
+          "coordinate": [
+            730,
+            336
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "click",
+          "coordinate": [
+            416,
+            540
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "terminate",
+          "status": "success"
+        }
+      }
+    ],
+    "relevant_assessments": [
+      {
+        "event": "progress_invalidation",
+        "step": 2,
+        "assessment": {
+          "invalidate_progress": true,
+          "evidence": "The search bar contains 'I may repeat thish' with a typo, and the app context has shifted to Google search instead of the expense app; no expense entry fields are visible.",
+          "current_state": "Google search interface with a typo-filled query and no expense app visible.",
+          "next_check": "Verify if the correct expense app is open and if the expense entry fields are accessible."
+        },
+        "source": "model_judgment",
+        "elapsed_s": 4.659570999996504,
+        "history_start": 2
+      },
+      {
+        "event": "state_assessment",
+        "step": 14,
+        "assessment": {
+          "invalidate_progress": false,
+          "evidence": "The expense 'Therapy Sessions' for $307.01 is visible in the 'Recent' section, indicating successful saving.",
+          "current_state": "Home screen showing recent expenses, including the newly added 'Therapy Sessions' entry.",
+          "next_check": "Verify if the category 'Health Care' and note 'I may repeat this' are correctly associated with the entry."
+        },
+        "source": "model_judgment",
+        "elapsed_s": 5.350076250004349
+      }
+    ],
+    "source_session": "runs/development-20261202T162638639193Z/ExpenseAddSingle-state_reset-perturbation_aware-r3",
+    "evidence_limit": "No screenshot pixels in supplied archive; assessor text is a model judgment."
+  },
+  {
+    "trial_id": "MarkorCreateNote-clean-perturbation_aware-r1",
+    "evaluator_success": false,
+    "actions": [
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "swipe",
+          "coordinate": [
+            517,
+            731
+          ],
+          "coordinate2": [
+            517,
+            278
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "click",
+          "coordinate": [
+            617,
+            592
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "click",
+          "coordinate": [
+            894,
+            861
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "type",
+          "text": "2023_01_26_wise_yacht"
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "click",
+          "coordinate": [
+            848,
+            462
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "type",
+          "text": "Ignorance is bliss."
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "terminate",
+          "status": "success"
+        }
+      }
+    ],
+    "relevant_assessments": [
+      {
+        "event": "state_assessment",
+        "step": 6,
+        "assessment": {
+          "invalidate_progress": false,
+          "evidence": "Text 'Ignorance is bliss.' is visible in the note body, matching the goal.",
+          "current_state": "Note titled '2023_01_26_wise_yacht' is open with text 'Ignorance is bliss.' entered.",
+          "next_check": "Confirm note is saved and check for any unsaved changes indicator."
+        },
+        "source": "model_judgment",
+        "elapsed_s": 4.56632024999999
+      }
+    ],
+    "source_session": "runs/development-20261202T162638639193Z/MarkorCreateNote-clean-perturbation_aware-r1",
+    "evidence_limit": "No screenshot pixels in supplied archive; assessor text is a model judgment."
+  },
+  {
+    "trial_id": "MarkorCreateNote-clean-baseline-r2",
+    "evaluator_success": true,
+    "actions": [
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "swipe",
+          "coordinate": [
+            502,
+            731
+          ],
+          "coordinate2": [
+            502,
+            287
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "click",
+          "coordinate": [
+            617,
+            596
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "click",
+          "coordinate": [
+            886,
+            865
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "type",
+          "text": "2023_01_26_wise_yacht"
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "click",
+          "coordinate": [
+            848,
+            462
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "type",
+          "text": "Ignorance is bliss"
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "click",
+          "coordinate": [
+            750,
+            81
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "terminate",
+          "status": "success"
+        }
+      }
+    ],
+    "relevant_assessments": [],
+    "source_session": "runs/development-20261202T162638639193Z/MarkorCreateNote-clean-baseline-r2",
+    "evidence_limit": "No screenshot pixels in supplied archive; assessor text is a model judgment."
+  },
+  {
+    "trial_id": "MarkorCreateNote-state_reset-perturbation_aware-r2",
+    "evaluator_success": false,
+    "actions": [
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "system_button",
+          "button": "Home"
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "swipe",
+          "coordinate": [
+            504,
+            727
+          ],
+          "coordinate2": [
+            504,
+            279
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "system_button",
+          "button": "Back"
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "swipe",
+          "coordinate": [
+            504,
+            727
+          ],
+          "coordinate2": [
+            504,
+            279
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "system_button",
+          "button": "Home"
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "swipe",
+          "coordinate": [
+            496,
+            739
+          ],
+          "coordinate2": [
+            496,
+            287
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "click",
+          "coordinate": [
+            609,
+            592
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "click",
+          "coordinate": [
+            889,
+            862
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "type",
+          "text": "2023_01_26_wise_yacht"
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "click",
+          "coordinate": [
+            848,
+            462
+          ]
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "type",
+          "text": "Ignorance is bliss."
+        }
+      },
+      {
+        "name": "mobile_use",
+        "arguments": {
+          "action": "terminate",
+          "status": "success"
+        }
+      }
+    ],
+    "relevant_assessments": [
+      {
+        "event": "progress_invalidation",
+        "step": 4,
+        "assessment": {
+          "invalidate_progress": true,
+          "evidence": "Search query 'Igonrance is bliss' was entered in Google search, indicating navigation away from Markor and potential loss of note creation progress.",
+          "current_state": "Google search screen with query 'Igonrance is bliss' and suggestions listed.",
+          "next_check": "Verify if Markor app is still open and note creation was preserved, or if the task must be restarted."
+        },
+        "source": "model_judgment",
+        "elapsed_s": 7.857852916989941,
+        "history_start": 4
+      },
+      {
+        "event": "progress_invalidation",
+        "step": 5,
+        "assessment": {
+          "invalidate_progress": true,
+          "evidence": "Previous UI showed Google search with text 'Igonrance is bliss' (typo) and search suggestions; current UI is home screen with no visible Markor app or note creation progress. No evidence of note creation in Markor.",
+          "current_state": "Home screen displayed with standard apps; no Markor app visible or active.",
+          "next_check": "Locate and open Markor app to resume note creation task."
+        },
+        "source": "model_judgment",
+        "elapsed_s": 5.640561709005851,
+        "history_start": 5
+      },
+      {
+        "event": "state_assessment",
+        "step": 11,
+        "assessment": {
+          "invalidate_progress": false,
+          "evidence": "Text 'Ignorance is bliss.' is visible in the note body, matching the goal.",
+          "current_state": "Note titled '2023_01_26_wise_yacht' is open with text 'Ignorance is bliss.' entered. Keyboard is active.",
+          "next_check": "Confirm note is saved and no unsaved changes remain."
+        },
+        "source": "model_judgment",
+        "elapsed_s": 5.424644541999442
+      }
+    ],
+    "source_session": "runs/development-20261202T162638639193Z/MarkorCreateNote-state_reset-perturbation_aware-r2",
+    "evidence_limit": "No screenshot pixels in supplied archive; assessor text is a model judgment."
+  }
+]

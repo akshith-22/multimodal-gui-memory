@@ -1,0 +1,19 @@
+{
+  "completed_trials": 54,
+  "commits": [
+    "0f018b5cf1bf0aa347e2e0fb59a9f07cbfa8cda5",
+    "c9a2b04410114d39840ed7e929f9f650fb1fd474"
+  ],
+  "excluded": [
+    {
+      "path": "runs/development-20261202T151402509153Z/ExpenseAddSingle-clean-baseline-r1/trial.json",
+      "status": "missing_evaluator_result"
+    }
+  ],
+  "counts_by_task": {
+    "ContactsAddContact": 18,
+    "ExpenseAddSingle": 18,
+    "MarkorCreateNote": 18
+  },
+  "warning": "Complete 54-trial development set; three fixed task instances, not held-out evaluation."
+}
