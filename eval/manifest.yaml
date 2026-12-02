@@ -155,6 +155,8 @@ plan:
   development_checks:
     split: development
     conditions: [clean, state_reset]
+    configurations: [baseline, multimodal, perturbation_aware]
+    episodes: 3 instances x 2 conditions x 3 configurations x 3 reps = 54
     note: Unlimited during development; report separately and never pooled with held-out results.
 
 reporting:
