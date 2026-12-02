@@ -293,4 +293,12 @@ Use branches and pull requests for changes.
 Keep code version, task parameters, memory settings, perturbations, budget,
 and results together in each experiment's notes.
 
+| Team member | Completed work to document | Evidence to link |
+|---|---|---|
+| Akshith Reddy Ganta · `akshith-22` | Episodic memory, top-two retrieval, progress invalidation implementation, and matched-results analysis | [Memory implementation commit](https://github.com/akshith-22/multimodal-gui-memory/commit/69c6ad9394386d96a22c0db0197f3a8aac880fc7) and the results summary |
+| Shashank Gadipally · `gadipallyshashank` | Windows 11 setup and reproduction, evaluation manifest | [PR #1](https://github.com/akshith-22/multimodal-gui-memory/pull/1) |
+| Sai Sri Laxmi Ryakam · `SaiSriLaxmiR` | Perturbation configuration and verification, progress-invalidation decision table | [Decision-table commit](https://github.com/akshith-22/multimodal-gui-memory/commit/33b0211c438fbdba9ee1b1edf6f3cfce6f145c87) and configuration evidence |
+| Mukund Giridhar · confirm username | Matched trial execution and failure-trace analysis | Trial logs and a linked failure-analysis example |
+| Skandarsini Ramagiri Ramesh · confirm username | Mobile-Agent-v3 integration, debugging, architecture and walkthrough materials | Relevant shared code, workflow diagram, or annotated trace |
+
 See UPSTREAM.md and retained upstream license files for attribution.
